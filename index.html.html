@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100507">
+<title>Jayden Kiki — Enter the Universe</title>
+<style>
+:root{--bg:#090507;--panel:#16090d;--panel2:#200b12;--red:#e32646;--red2:#ff536c;--text:#fff4f5;--muted:#c6aeb3;--line:rgba(255,83,108,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#54101f 0,transparent 48%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans Thai",system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#ff8294 1px,transparent 1px),radial-gradient(#fff 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:0 0,40px 60px;mask-image:linear-gradient(to bottom,#000,transparent 90%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,5,7,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.08em;font-size:20px}.brand b{color:var(--red2)}nav{display:flex;gap:8px;align-items:center}nav a{font-size:14px;color:var(--muted);padding:10px 13px;border-radius:999px}nav a:hover,nav a.active{color:white;background:#3b101c}
+.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.hero{min-height:590px;display:grid;place-items:center;text-align:center;padding:90px 0 70px;position:relative}.eyebrow{color:var(--red2);font-size:12px;letter-spacing:.28em;font-weight:800}.hero h1{font-size:clamp(48px,9vw,94px);line-height:1.02;margin:22px 0 16px;letter-spacing:-.055em;text-shadow:0 0 35px #e326464c}.hero h1 span{color:var(--red2)}.hero p{color:var(--muted);max-width:570px;line-height:1.9;margin:0 auto 30px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{border:1px solid var(--line);padding:13px 20px;border-radius:999px;font-weight:750;font-size:14px;display:inline-flex;align-items:center;gap:9px;cursor:pointer;transition:.2s}.primary{background:linear-gradient(135deg,#ff536c,#a90f2d);color:white;box-shadow:0 8px 30px #e3264633;border:0}.secondary{background:#1a0a0f;color:#ffe8eb}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+section{padding:68px 0;scroll-margin-top:85px}.section-head{text-align:center;margin-bottom:30px}.section-head small{color:var(--red2);letter-spacing:.2em;font-weight:800}.section-head h2{font-size:clamp(28px,5vw,42px);margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#1b0b11,#10070a);border:1px solid var(--line);border-radius:20px;padding:25px;min-height:180px;box-shadow:0 15px 50px #0005}.icon{width:42px;height:42px;border-radius:13px;background:#48101f;color:#ff8294;display:grid;place-items:center;font-size:20px}.card h3{margin:18px 0 8px}.card p{color:var(--muted);line-height:1.7;font-size:14px;margin:0 0 16px}.arrow{color:var(--red2);font-size:13px;font-weight:800}
+.panel{max-width:780px;margin:auto;background:linear-gradient(145deg,#1b0b11,#10070a);border:1px solid var(--line);border-radius:22px;padding:28px}.rule-list{display:grid;gap:12px}.rule{padding:17px 18px;border-radius:14px;background:#200d13;border:1px solid #57202e}.rule strong{display:block;margin-bottom:5px}.rule span{color:var(--muted);font-size:14px;line-height:1.7}
+.contact{text-align:center}.contact .panel p{color:var(--muted);line-height:1.8}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center}
+#toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#32101b;border:1px solid var(--line);padding:12px 18px;border-radius:12px;transition:.25s;z-index:10}#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:720px){.menu{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;padding:12px 18px 18px;background:#10070a;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}nav.open{display:flex}nav a{text-align:center}.cards{grid-template-columns:1fr}.hero{min-height:520px}.nav{height:68px}header nav{top:68px}.panel{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">✦ <b>JAYDEN</b> KIKI</a><button class="menu" id="menu" aria-label="เปิดเมนู">☰</button><nav id="nav"><a href="#home">หน้าหลัก</a><a href="#account">บัญชี</a><a href="#rules">กฎ</a><a href="#contact">ติดต่อ</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="eyebrow">✧ ENTER THE UNIVERSE ✧</div><h1>Jayden <span>Kiki</span></h1><p>ยินดีต้อนรับเข้าสู่พื้นที่ของ Jayden Kiki<br>สำรวจข้อมูลบัญชี อ่านกฎ และติดต่อเราได้จากที่นี่</p><div class="actions"><a class="btn primary" href="#account">▤ ดูข้อมูลบัญชี</a><a class="btn secondary" href="#contact">✉ ติดต่อเรา</a></div></div></section>
+<section id="account"><div class="wrap"><div class="section-head"><small>✦ EXPLORE</small><h2>เลือกหมวดหมู่</h2><p>ทุกอย่างที่คุณต้องการ อยู่ในที่เดียว</p></div><div class="cards">
+<a class="card" href="#account-info"><div class="icon">▤</div><h3>บัญชี</h3><p>ข้อมูลบัญชีและรายละเอียดการชำระเงิน</p><span class="arrow">ดูรายละเอียด ↗</span></a>
+<a class="card" href="#rules"><div class="icon">◇</div><h3>กฎและข้อกำหนด</h3><p>อ่านข้อตกลงและกฎทั่วไปก่อนใช้งาน</p><span class="arrow">อ่านกฎ ↗</span></a>
+<a class="card" href="#contact"><div class="icon">✉</div><h3>ช่องทางการติดต่อ</h3><p>ติดต่อสอบถาม พูดคุย หรือจ้างงาน</p><span class="arrow">ติดต่อเรา ↗</span></a>
+</div></div></section>
+<section id="account-info"><div class="wrap"><div class="section-head"><small>▤ ACCOUNT</small><h2>ข้อมูลบัญชี</h2><p>รายละเอียดบัญชีและการชำระเงิน</p></div><div class="panel"><div class="rule-list"><div class="rule"><strong>ข้อมูลบัญชี</strong><span>เพิ่มชื่อบัญชีหรือรายละเอียดที่ต้องการแสดงได้ในส่วนนี้</span></div><button class="rule transfer-toggle" id="transferToggle" type="button" aria-expanded="false" aria-controls="transferDetails" style="width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer">
+<strong>ช่องทางการโอน <span style="float:right;color:var(--red2)">＋</span></strong>
+<span>กดเพื่อดูรายละเอียดช่องทางการโอน</span>
+</button>
+<div class="rule" id="transferDetails" hidden>
+<strong>รายละเอียดช่องทางการโอน</strong>
+<span style="display:block;margin-top:8px">ชื่อบัญชี: จักรพงศ์ วันจงคำ</span>
+<span style="display:block;margin-top:6px">พร้อมเพย์ / TrueMoney Wallet: 0649149948</span>
+</div></div></div></div></section>
+<section id="rules"><div class="wrap"><div class="section-head"><small>◇ GUIDELINES</small><h2>กฎและข้อกำหนด</h2><p>กรุณาอ่านรายละเอียดให้ครบถ้วนก่อนใช้บริการ</p></div><div class="panel rule-list"><div class="rule"><strong>01 · กฎการใช้งาน</strong><span>โปรดใช้บริการอย่างสุภาพ เคารพผู้อื่น และไม่กระทำการที่สร้างความเสียหายแก่ผู้อื่น</span></div><div class="rule"><strong>02 · การซื้อขายและชำระเงิน</strong><span>ตรวจสอบรายละเอียดและเงื่อนไขให้เรียบร้อยก่อนยืนยันรายการ</span></div><div class="rule"><strong>03 · การติดต่อสอบถาม</strong><span>หากพบปัญหาหรือมีข้อสงสัย สามารถติดต่อผ่านช่องทางที่ระบุไว้</span></div></div></div></section>
+<section id="contact" class="contact"><div class="wrap"><div class="section-head"><small>✉ CONTACT</small><h2>ช่องทางการติดต่อ</h2><p>มีคำถามหรือต้องการพูดคุย? ติดต่อเราได้เลย</p></div><div class="panel"><p>กดปุ่มด้านล่างเพื่อเชื่อมต่อกับช่องทางติดต่อของ Jayden Kiki</p><div class="actions"><a class="btn primary" href="https://discord.com/" target="_blank" rel="noopener">✦ Discord</a><a class="btn secondary" href="mailto:">✉ Email</a></div><p style="font-size:12px;margin-top:18px">หมายเหตุ: เปลี่ยนลิงก์ Discord และอีเมลเป็นช่องทางจริงของคุณก่อนเผยแพร่</p></div></div></section>
+</main><footer><div class="wrap">✦ JAYDEN KIKI ✦ <br><span>Made with passion · © <span id="year"></span></span></div></footer><div id="toast">ยินดีต้อนรับสู่ Jayden Kiki ✦</div>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));const transferToggle=document.getElementById('transferToggle'),transferDetails=document.getElementById('transferDetails');transferToggle.addEventListener('click',()=>{const isOpen=transferToggle.getAttribute('aria-expanded')==='true';transferToggle.setAttribute('aria-expanded',String(!isOpen));transferDetails.hidden=isOpen;transferToggle.querySelector('strong span').textContent=isOpen?'＋':'−';});document.getElementById('year').textContent=new Date().getFullYear();window.addEventListener('load',()=>{const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)});
+</script>
+</body></html>
